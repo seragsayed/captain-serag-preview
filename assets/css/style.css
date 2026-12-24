@@ -769,14 +769,15 @@ video{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none}
 }
 
 /* ===== بطاقات الشهادات + الـ lightbox (الدفعة التانية) ===== */
-.cert-cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;border-top:0}
-@media (max-width:1199px){.cert-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:1023px){.cert-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:767px){.cert-cards{grid-template-columns:1fr}}
+.cert-cards{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;border-top:0}
+@media (max-width:767px){.cert-cards{gap:14px}}
 .cert-cards .cert{
   display:flex;flex-direction:column;align-items:stretch;gap:14px;min-width:0;max-width:100%;
   padding:14px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.028);
 }
+.cert-cards .cert{flex:0 1 calc((100% - 36px)/3)}
+@media (max-width:1023px){.cert-cards .cert{flex-basis:calc((100% - 18px)/2)}}
+@media (max-width:767px){.cert-cards .cert{flex-basis:100%}}
 .cert-cards .cert-thumb{
   position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;
   width:100%;aspect-ratio:3/4;padding:12px;border-radius:14px;cursor:pointer;
