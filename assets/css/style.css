@@ -784,6 +784,7 @@ video{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none}
 .cert-cards .cert .ico svg{width:17px;height:17px}
 .cert-cards .cert .tagline{font-size:.68rem;margin:0 0 3px}
 .certs-toggle-row{display:flex;justify-content:center;margin-top:20px}
+#certs.certs-collapsed{padding-bottom:clamp(36px,4vw,56px)}
 .certs-toggle{
   display:inline-flex;align-items:center;gap:9px;padding:11px 24px;border-radius:999px;
   border:1px solid rgba(0,180,216,.5);background:rgba(0,180,216,.08);color:var(--turq);
