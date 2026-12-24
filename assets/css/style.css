@@ -785,7 +785,7 @@ video{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none}
 }
 .cert-cards .cert-thumb:hover{border-color:rgba(0,180,216,.8);background:rgba(0,180,216,.1)}
 .cert-cards .cert-thumb:focus-visible{outline:2px solid var(--turq);outline-offset:3px}
-.cert-cards .cert-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cert-cards .cert-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8px}
 .cert-cards .thumb-ph svg{width:28px;height:28px;opacity:.85}
 .cert-cards .thumb-lbl{font-size:.72rem;color:var(--muted)}
 .cert-cards .cert-body{display:flex;gap:13px;align-items:flex-start;padding:2px 4px 4px;min-width:0}
